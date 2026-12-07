@@ -25,7 +25,7 @@ ndarray = "0.17"
 contour = "0.13"
 
 # Geometry and projections
-geo = "0.33"
+geo = "0.34"
 proj = "0.32"
 
 # Polyline encoding
